@@ -1,0 +1,6 @@
+sherpa-onnx==1.13.3
+soundfile==0.14.0
+sounddevice==0.5.3
+numpy==2.2.6
+huggingface_hub==1.21.0
+requests==2.34.2

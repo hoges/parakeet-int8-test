@@ -1,0 +1,6 @@
+.venv/
+models/
+*.srt
+*.vtt
+__pycache__/
+*.pyc
